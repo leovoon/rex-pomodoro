@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+codedb.snapshot
+.claude/
+.graff/
+.harness/
+.agents/
+.env
+*.key
+*.jks
+*.p12
